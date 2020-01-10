@@ -17,8 +17,8 @@ Unityゲームもデバッグできる、超やばいハッキングツール。
 * https://github.com/0xd4d/dnSpy
 
 ## zipmodの作り方
-https://github.com/IllusionMods/BepisPlugins/wiki
+* https://github.com/IllusionMods/BepisPlugins/wiki
 
 こっちのページは、コイカツからエモクリにmodをポーティングするときのガイドがあります。
 髪Modのシェーダを直す方法も書いてあります。
-https://github.com/DeathWeasel1337/KK_Plugins/wiki
+* https://github.com/DeathWeasel1337/KK_Plugins/wiki
